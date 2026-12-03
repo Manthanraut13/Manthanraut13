@@ -16,7 +16,7 @@
 
 ## About
 
-2nd-year B.Tech AI & Data Science student at ZCOER, Pune — building production-grade AI systems since before most of my peers knew what n8n was.
+3rd-year B.Tech AI & Data Science student at ZCOER, Pune — building production-grade AI systems since before most of my peers knew what n8n was.
 
 Not tutorials. Not clones. Real automations solving real business problems.
 
